@@ -1,3 +1,6 @@
+import { defineConfig } from "cz-git";
+
+
 export default defineConfig({
   rules: {
     // @see: https://commitlint.js.org/#/reference-rules
