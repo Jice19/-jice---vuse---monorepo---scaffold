@@ -19,6 +19,7 @@
         "**/language.ts",
         "**/package.json",
         "eslint.config.js",
-        ".gitignore"
+        ".gitignore",
+        "commitlint.config.js"
     ]
 }

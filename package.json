@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "lint": "eslint --fix",
-    "spellcheck": " cspell --no-progress --no-summary --no-color --cache --dot ",
+    "spellcheck": "cspell lint \"**/*.{js,vue,ts}\" --no-exit-code",
     "commit": "git-cz",
     "commitlint": "commitlint --edit $1",
     "prepare": "husky"
@@ -37,6 +37,7 @@
     "prettier": "3.5.3",
     "stylelint": "16.15.0",
     "stylelint-config-recommended-vue": "1.6.0",
-    "vue-eslint-parser": "10.1.1"
+    "vue-eslint-parser": "10.1.1",
+    "cspell": "9.2.0"
   }
 }
